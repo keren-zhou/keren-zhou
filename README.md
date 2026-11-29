@@ -20,6 +20,7 @@
 
 ### 🛠️ Projects
 
+- [Kosmo-GFM](https://arxiv.org/abs/2611.16840v1) — Kosmo-GFM: A Production-Ready Geometry Foundation Model
 - [d4rt-waymo](https://github.com/keren-zhou/D4RT-waymo) — Plücker相机先验，基于D4RT框架，waymo数据集微调，输出绝对米制尺度的三维重建与点追踪
 - [DGGT-omega](https://github.com/keren-zhou/DGGT-omega) — 用 VGGT-Ω 替换 DGGT 骨干，在nuScenes上训练，前馈式 4D Gaussian 重建
 - [d4rt](https://github.com/keren-zhou/open-d4rt-DDAD) — 基于 DDAD 自驾数据集，对open-d4rt进行训练，评估指标和可视化
