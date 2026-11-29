@@ -4,7 +4,7 @@
 
 ### 🔬 Research Interests
 
-- Feedforward 3D/4D Reconstruction and 3D/4DGS
+- Feedforward 3D/4D and 3D/4DGS
 - Generative World Models
 - Multimodal Reasoning
 - AI Infra
