@@ -4,8 +4,8 @@
 
 ### 🔬 Research Interests
 
-- Feedforward 3D/4D Reconstruction and Generation
-- World Models
+- Feedforward 3D/4D Reconstruction and 3D/4DGS
+- Generative World Models
 - Multimodal Reasoning
 - AI Infra
 
@@ -13,7 +13,6 @@
 
 ### 💼 Experience
 
-- **上海大学** · 人工智能专业 · 硕士研究生 · 2025.9–至今
 - **Deptrum上海光鉴科技**（上海）· C/C++ 工程师 · 2023.5–2024.7  
   跨平台 3D 相机 SDK 开发（Win / Linux / ARM），也写 ROS 驱动
 
