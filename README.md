@@ -1,7 +1,5 @@
 ## Hi,  I'm Keren Zhou 👋
 
----
-
 ### 🔬 Research Interests
 
 - 3D/4D Vision (Feedforward & Generative Models, FFGS/4DGS)
@@ -16,7 +14,7 @@
 - **Deptrum上海光鉴科技**（上海）· C++/3D视觉 工程师 · 2023.5–2024.7  
   负责高性能跨平台 3D 相机 SDK 开发（Win / Linux / ARM），包括 ROS 驱动等。
 
-
+---
 ### 📄 Papers
 
 - **[Kosmo-GFM: A Production-Ready Geometry Foundation Model](https://arxiv.org/abs/2611.16840)** · arXiv 2026 · 共同作者
