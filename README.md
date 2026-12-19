@@ -18,7 +18,7 @@
 ### 📄 Papers
 
 - **[Kosmo-GFM: A Production-Ready Geometry Foundation Model](https://arxiv.org/abs/2611.16840)** · arXiv 2026 · 共同作者
-- **Internalized Structured Perception-Reasoning Chain for Multi-Attribute Visual Analogical Reasoning** · AIJ (CCF-A) · 第一作者
+- **Internalized Structured Perception-Reasoning Chain for Multi-Attribute Visual Analogical Reasoning** · AIJ (CCF-A) · 一作
 
 ---
 
